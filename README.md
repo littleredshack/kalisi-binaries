@@ -1,9 +1,9 @@
 # Kalisi
 
-Build 6964. The downloads are the release assets for `v6964`:
+Build 6975. The downloads are the release assets for `v6975`:
 
-https://github.com/littleredshack/kalisi-binaries/releases/download/v6964/kalisi-mac-6964.dmg — 28 MB
-https://github.com/littleredshack/kalisi-binaries/releases/download/v6964/kalisi-linux-6964.tar.gz — 19 MB
-https://github.com/littleredshack/kalisi-binaries/releases/download/v6964/kalisi-windows-6964.zip — 19 MB
+https://github.com/littleredshack/kalisi-binaries/releases/download/v6975/kalisi-mac-6975.dmg — 28 MB
+https://github.com/littleredshack/kalisi-binaries/releases/download/v6975/kalisi-linux-6975.tar.gz — 19 MB
+https://github.com/littleredshack/kalisi-binaries/releases/download/v6975/kalisi-windows-6975.zip — 19 MB
 
 This repository, littleredshack/kalisi-binaries, is the update channel. The tree carries no product bytes — the artefact is a release asset, and the build number, byte length, digest, signature and signing key it is verified against stand in `manifest.json` beside this file, read at the head commit.
