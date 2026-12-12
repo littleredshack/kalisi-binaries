@@ -1,9 +1,9 @@
 # Kalisi
 
-Build 7025. The downloads are the release assets for `v7025`:
+Build 7032. The downloads are the release assets for `v7032`:
 
-https://github.com/littleredshack/kalisi-binaries/releases/download/v7025/kalisi-mac-7025.dmg — 24 MB
-https://github.com/littleredshack/kalisi-binaries/releases/download/v7025/kalisi-linux-7025.tar.gz — 16 MB
-https://github.com/littleredshack/kalisi-binaries/releases/download/v7025/kalisi-windows-7025.zip — 16 MB
+https://github.com/littleredshack/kalisi-binaries/releases/download/v7032/kalisi-mac-7032.dmg — 24 MB
+https://github.com/littleredshack/kalisi-binaries/releases/download/v7032/kalisi-linux-7032.tar.gz — 16 MB
+https://github.com/littleredshack/kalisi-binaries/releases/download/v7032/kalisi-windows-7032.zip — 16 MB
 
 This repository, littleredshack/kalisi-binaries, is the update channel. The tree carries no product bytes — the artefact is a release asset, and the build number, byte length, digest, signature and signing key it is verified against stand in `manifest.json` beside this file, read at the head commit.
