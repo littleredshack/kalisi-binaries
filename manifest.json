@@ -1,44 +1,44 @@
 {
-  "build": 7043,
-  "shackCommit": "36e88cab2f0df62966b57466f9ff4e638e31ad3e",
-  "engineCommit": "36e88cab2f0df62966b57466f9ff4e638e31ad3e",
-  "cutAt": "2026-12-13T15:00:08.000000000Z",
-  "publishedAt": "1797175460772000000",
+  "build": 7046,
+  "shackCommit": "54c4d5352cd623e5de1c49c068c20f312f4c21a0",
+  "engineCommit": "54c4d5352cd623e5de1c49c068c20f312f4c21a0",
+  "cutAt": "2026-12-13T20:33:53.000000000Z",
+  "publishedAt": "1797194800654000000",
   "artefacts": [
     {
       "platform": "darwin-arm64",
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7043/kalisi-mac-7043.dmg",
-      "bytes": 24433471,
-      "sha256": "6ed378a0dc959ea1847bc87b4e1b42dda17abc2876a388879818a23a5071ef81",
-      "signature": "9acd9e99c8d0dcbf22a34c060e0c0a36d54a3b5b84d5d5b03a7689f5cf5f22fdb8fa84155963985c6c32d40fe1e317460125d2c93fadd350bd13a29600e2870a",
-      "identitySignature": "035e65df0c446ce04b90c238f813efce885c03b2c96f2501d93526e6cc51818d1cb79b73b982192d924d6866e19e6bd1c648e3f57fdfd90ef9d0a0d8ce1cb103",
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/kalisi-mac-7046.dmg",
+      "bytes": 24320061,
+      "sha256": "71c6b47db8192e9e582f9ed9a243f8bf2431102298550b9c3bfdec5b81ab2202",
+      "signature": "abe037a3166cac42ebf636f3bae493cb7565c9ab86bde50fd41ecc4613e307496b0e42a24e3dd118293ac00ce20d01ee16129d1832c64d05942d15549fc9fa09",
+      "identitySignature": "b78aa4731e017810b4e25b6cc6faaa5e953e2486e127134a129c95c9c26cc8d408712de61e5de403f47e29dbea0cb294ae71b3383a35ba163383c53c7f231500",
       "signingKey": "26040279307c50ffcec9a70b3dd5d36f727af25b9573cfdf94d7e2d870426f62"
     },
     {
       "platform": "darwin-x64",
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7043/kalisi-mac-7043.dmg",
-      "bytes": 24433471,
-      "sha256": "6ed378a0dc959ea1847bc87b4e1b42dda17abc2876a388879818a23a5071ef81",
-      "signature": "d8cdf2e2b0f1fd55d7b20ba0a123d14f5c8f372fe67a1748b2687eba92c6b4ced51431aab04ded9297573531aebb3b8c21cc8ab818e12f73ce8e446b4d8a6809",
-      "identitySignature": "12102dacab0eac074924823aab81935d48febee417daa8fb48ee1edc026d602a6998b646f205cc905e13d0ce7ae7d8ea74c446188c33a8bb6c97500c095e8400",
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/kalisi-mac-7046.dmg",
+      "bytes": 24320061,
+      "sha256": "71c6b47db8192e9e582f9ed9a243f8bf2431102298550b9c3bfdec5b81ab2202",
+      "signature": "962e4b1c79423f8800145b0b960b9ce272788c66dd13066d97f8508dca38ee0e8df897b653f4b274210ece01a91dbf6bc47659f36ca2e332ece4cf1ee14b710f",
+      "identitySignature": "42ccd260b1318bcb9eb4eb5a723222e9a78128584528db15e87cec109bac0b992bb34fc3775764a1eec2fd7b6da01f7a2766875a6192f65bdbb035dadab6850b",
       "signingKey": "26040279307c50ffcec9a70b3dd5d36f727af25b9573cfdf94d7e2d870426f62"
     },
     {
       "platform": "linux-x64",
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7043/kalisi-linux-7043.tar.gz",
-      "bytes": 16349024,
-      "sha256": "25172b60bf8a4dec229951e25ac6ad330b3e68f88e83cf7c8ba6a1f9569c673d",
-      "signature": "11505a183c23317b466b202370589eebc955e12f37da13f667520663075f5cf49d41b7e37fd44ef907c8b0fee4c7538f08723078b5767f0316323ee43f51ea0d",
-      "identitySignature": "ba427ffe39c73f7374681be1bd44d320a1324f33ab2ec58ef5485de27b4bca3791ad2884b2e224f3b56df9ab6103859624d2fa80fce6f30393f6a8512bb94006",
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/kalisi-linux-7046.tar.gz",
+      "bytes": 16256204,
+      "sha256": "d5a87aec154dd9d1cacae6e974dd55eba436ea4bfad49c6401499a26dee84f83",
+      "signature": "13c9b59c851f45577df09c6501ecb96b5d23daa8184f2b9d77472df8882a2a5d825a296983f0328558687f4b5682a60bdfaa7399115328760bafe3d3dc7a0400",
+      "identitySignature": "4e8a65113cca6f45168357492b5af799d466c64a83a2fa366ff3e15e12c844f7b88a436b43a514acc55954d60e3a86693138c4c64857331963e70fe1d69e4005",
       "signingKey": "26040279307c50ffcec9a70b3dd5d36f727af25b9573cfdf94d7e2d870426f62"
     },
     {
       "platform": "windows-x64",
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7043/kalisi-windows-7043.zip",
-      "bytes": 15889608,
-      "sha256": "d75749284af1e604d6b74dd030d2e31f25ca73c5f2c56ca92b0d4a7c5abbb15e",
-      "signature": "6e2771cb5e981523ae10d5d12d1ab49426cc4f046519d0a0bf9f55cd905f8c6a191c6f6a98c99af6d9a1ac8ab996162cdbd3c208117b7be926900d80d4ff8c09",
-      "identitySignature": "6ec840bde647fd2c4488672bc0a065b9b47bbd0fcd4ca13c46f37566840b9b7a5eee7a13105e663ed639885b8c1060f76011451175804660cda542086295c107",
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/kalisi-windows-7046.zip",
+      "bytes": 15671144,
+      "sha256": "a64debeb58b414367eef2b574edfd3dcfd18329c34b9f5631432d7da27457fa5",
+      "signature": "355768b84ab7fff569894746fc62c089fa94ae33a8571322630970e25b28ccb2862dfc646b7b76a4446f07e2f1c81772440b945c95a5b7875b6b8e0c6283e70c",
+      "identitySignature": "54d242a601a116d6974e750d41456a7d162961d8264ff4575a8244462660180df8e90ae80b8262f75ad1f13625335594a2993d2787ce01597ba4832c2411b302",
       "signingKey": "26040279307c50ffcec9a70b3dd5d36f727af25b9573cfdf94d7e2d870426f62"
     }
   ],
@@ -46,26 +46,26 @@
     {
       "canister": "f47ef93b-ca05-5891-b600-412d38df2719",
       "name": "activity",
-      "signature": "84206fedd12cb78c4a4c83247a5849b8c807de9e74bd5fbe6946036090e8a84a",
-      "sha256": "80f04d25a5aa376a421184ef378faa62a4e552128b326dd63c568f725b80d3a2",
-      "bytes": 113819,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-activity-84206fedd12cb78c.kpay"
+      "signature": "13ea5b5fdff084a5f56a18f9b880754d06e079a83868a23da2d7f250e9b9e976",
+      "sha256": "1c3229164f3bc52fa8ad660ff3065135f1e5b26aaae25c472676cc3c21f2919b",
+      "bytes": 110496,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-activity-13ea5b5fdff084a5.kpay"
     },
     {
       "canister": "b415ba43-ab67-53a4-bc5f-dff4073a6d32",
       "name": "agent",
-      "signature": "9819e53f055381560f96b6265a515231decb23e73bb339b6d26fe1e32d3d2540",
-      "sha256": "f01066949b88170cfaba8dcb4c399c2898b2f1bcaeca72164aa1b73fe1028771",
-      "bytes": 1311932,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-agent-9819e53f05538156.kpay"
+      "signature": "ea7c633cd9bbf62639c8e64e3f51fee475e64fe83f5ba699f6fc22701ab492e8",
+      "sha256": "b0fb2be204baab66ff3b8cab2427c25991beafd358b2234edbb4929c124b9b38",
+      "bytes": 1303965,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-agent-ea7c633cd9bbf626.kpay"
     },
     {
       "canister": "5a14dd8e-71ae-50f1-ba82-c22b750d02df",
       "name": "analytics",
-      "signature": "53467d617fc4658cbc708620d441b1b2831105458c109413f0698e8fc55df777",
-      "sha256": "eb913a74bcab686c02005490b5ed7cb9bceb401901d3c73d43b9aadca125d538",
-      "bytes": 1386141,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-analytics-53467d617fc4658c.kpay"
+      "signature": "3342e36492f2bce41a82be64d368e52893ed1613d0ca10db96967530bc2f3766",
+      "sha256": "d4eea84ab08c6f56d2bf62f9b51e67ad53138bba91106d0d9dae9b39395165ed",
+      "bytes": 1376417,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-analytics-3342e36492f2bce4.kpay"
     },
     {
       "canister": "42313e80-e705-49e2-8d92-a69b0a910e14",
@@ -94,26 +94,26 @@
     {
       "canister": "99f1be96-2c7e-532e-a2f2-f7cd9c46d7de",
       "name": "board",
-      "signature": "99cbbfd9f0d5eb424694c05fe6271329958f1d5618e1f7b042c1a552606397bb",
-      "sha256": "41d9c4ac6dc376b37c15befb5e1fccac24a05290a9064d6e14eabf5e02262cd3",
-      "bytes": 190333,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-board-99cbbfd9f0d5eb42.kpay"
+      "signature": "9453838ddaf026a645e5980866dd7cdddfc3797ee5da02d75fe4e0917c4551c6",
+      "sha256": "9440e89b63ad68dbc6286b96bc0b0355abdfb2a49e59d40693d77d0542f64b19",
+      "bytes": 182828,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-board-9453838ddaf026a6.kpay"
     },
     {
       "canister": "548d7ca1-3ec1-5d85-90b7-57e6308059c7",
       "name": "calendar",
-      "signature": "b6abb4499ca626b1cc382c362b93f19c957e109eea9abdcfbadd789607391860",
-      "sha256": "96dbf12d40ebf4ebffc03725488361bd7662b159f3e02d9ac27695a67074a9d1",
-      "bytes": 371927,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-calendar-b6abb4499ca626b1.kpay"
+      "signature": "4ed87d2fcce60e4b4cc5994cafd13b2232f8ddcb7a1986f4f9a744dc50e06cd0",
+      "sha256": "4e5e1076621ce3e78cf6c8d529b66c1a4f37ad1461a4517f25d02252f7c274f3",
+      "bytes": 363880,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-calendar-4ed87d2fcce60e4b.kpay"
     },
     {
       "canister": "ea654825-5d91-516f-ac4c-28b84c5ccfb8",
       "name": "canvas",
-      "signature": "95fcd891963e0e670bc5a577a7faf290341c8999ed6473039f9f74bd4ddbe9f0",
-      "sha256": "4f5885834846addf99ddcfa0619abfbf24af7574a837c09bf19617c7c6a544d4",
-      "bytes": 1313317,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-canvas-95fcd891963e0e67.kpay"
+      "signature": "d4a18a0a36144c735685663b15f5909d8f3549fd42adea49c79814ec0755c57c",
+      "sha256": "21b0b66435571c154afa40c22793e93e55d3be9095127dd26ff53ffe7a53a6be",
+      "bytes": 1305638,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-canvas-d4a18a0a36144c73.kpay"
     },
     {
       "canister": "f8b26692-80e7-4207-b4df-fb7b913e4979",
@@ -134,154 +134,154 @@
     {
       "canister": "943ac2f5-92ad-5cb6-8698-2c761fd0c2eb",
       "name": "ctrader",
-      "signature": "191a80f5f1fbed9c3eddec484f2bb5a3d7bf4c411f38aa65d754d01c7f2f216e",
-      "sha256": "e75a18f854e61c6b2d9caa9b241d97db0faa74aa20c0f13f12c075074fdff1f7",
-      "bytes": 217883,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-ctrader-191a80f5f1fbed9c.kpay"
+      "signature": "83b16450e9da2b5fa736d039087ea935d4be16f9790a7e11cbf7d7c7051eeca8",
+      "sha256": "b85f7d843570a31c5ea70e219032d445029ab3f31fa9d9028cea19b3bbc2e816",
+      "bytes": 210281,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-ctrader-83b16450e9da2b5f.kpay"
     },
     {
       "canister": "88accdf3-b335-557a-a98a-bf89d5b4d2bf",
       "name": "dataModel",
-      "signature": "56e93c82d340112fa98aa65b0e8f050cd22f60c3589d3bff3dbb93a737dc9401",
-      "sha256": "9eccecd1e6055d4f727f3b3e0dfcfe9ff476434d5827641823b7602895f00709",
-      "bytes": 125016,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-dataModel-56e93c82d340112f.kpay"
+      "signature": "bdcf38a3b0fb76f2524061165b47a811370b1dafd560fe3561b4c9b6c6de7d36",
+      "sha256": "40e07087e1fb2170c37c606a805a35163efada268c0fa16e46e27f7709cadd92",
+      "bytes": 117875,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-dataModel-bdcf38a3b0fb76f2.kpay"
     },
     {
       "canister": "5661712c-79a9-52c2-aa81-926dfc7937bf",
       "name": "document",
-      "signature": "65b13ce1d81960f49061fda48005f90bc348c79945ed4ba4c7d75cad9d578862",
-      "sha256": "850c339ff8edc891477cecb187076658ea2492e760c7d4611c7aa5918759a724",
-      "bytes": 3763562,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-document-65b13ce1d81960f4.kpay"
+      "signature": "bb9cee96cc47530389f902f9bdf6729458853ef844e2e9a7a7c6e4a7a0c305c1",
+      "sha256": "57bd85d71640d62ef04ddb55dc3163532ab00bd36ced26c2a2f7e4dd54afe5c1",
+      "bytes": 3759267,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-document-bb9cee96cc475303.kpay"
     },
     {
       "canister": "2e7c7e0d-3a22-42af-b3ba-e4c1b23a8cc1",
       "name": "documents",
-      "signature": "e5527ac7d07a805554372bb0c83935f72118632aa5086f7c18b9ee1c41eb19cd",
-      "sha256": "baedb27c02a667ae73cf24dc39daa0136e155cab61f2569c3468fa10e3e4b455",
-      "bytes": 155003,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-documents-e5527ac7d07a8055.kpay"
+      "signature": "8e9bc116810403db57b37bb4a5daa879224d51ae5ee258cb1938f0c52b9828d4",
+      "sha256": "c509df8892b7af3878fd38fad78ed27ecf0f68eadf36ddec6c5f706fd5bef419",
+      "bytes": 159743,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-documents-8e9bc116810403db.kpay"
     },
     {
       "canister": "64d9fb33-aa85-5cf1-94eb-e3918ff8369c",
       "name": "drive",
-      "signature": "d13548810f9c3dd917b59e5a630712645a0b3275e2c52f1808a387954e9bf0a7",
-      "sha256": "cac71cfd0c25cf5b6308896b55d47da556721a994512d9f912142fc7afa0b3bc",
-      "bytes": 177991,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-drive-d13548810f9c3dd9.kpay"
+      "signature": "1c6d1bb8112d6b76d853f67021a5b2b104aec0ce65337eaa6f71e628ad4ccdd3",
+      "sha256": "60fa6325b8b98f084339e6845d96ae23de3ccf42dc57750dbad4c8dde3fe54f3",
+      "bytes": 170888,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-drive-1c6d1bb8112d6b76.kpay"
     },
     {
       "canister": "dc191aac-da23-516d-b971-75f63367bf56",
       "name": "files",
-      "signature": "4ceb2f7cc4835c77cec81cda2bcc6183de5da60cd2c31885ecf027e04978fec7",
-      "sha256": "ca136cdce462908424fc7e3636ec49a5fb6b489b5d7a5299cf361fa2ea8d7f14",
-      "bytes": 721383,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7043/canister-files-4ceb2f7cc4835c77.kpay"
+      "signature": "94a2b4286d12e8fe29987c0463c66f963b022ab086ddbeda844c4937f2f20c3f",
+      "sha256": "8a015ce488e4c7dbcdb601352e0d51f60950a7c405e8bc6d127c0e5e4ca73ca3",
+      "bytes": 725109,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-files-94a2b4286d12e8fe.kpay"
     },
     {
       "canister": "c3e24e0f-69f4-5058-a601-3bc9b54a5059",
       "name": "graph",
-      "signature": "55bda8e4b07b87b6666d936a3e7c5ff95a4a9be5a61d84af0490629091e382fa",
-      "sha256": "acb45519cc4c8b1538c91d370fc18976114adc6a2839d8f1c3794c850833b574",
-      "bytes": 203629,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-graph-55bda8e4b07b87b6.kpay"
+      "signature": "cbe4658be46eaad06434c679004a58421ebff2bf80e1a658c86e9b260c95aacc",
+      "sha256": "2d2436692bbf3f9ac708de6e20ac5aab373a96af46e2b1b225a0675e532a334a",
+      "bytes": 196316,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-graph-cbe4658be46eaad0.kpay"
     },
     {
       "canister": "ab5c6328-e4f0-565e-ad79-a90f5a8c5552",
       "name": "guides",
-      "signature": "b3621c8f75d82cd23c441da35fe8c65f2b4e8865ea0fb21f39c8d35f58aa0fd4",
-      "sha256": "838400c63ca51b4ac06982caeb67225c645224d46159b8838e24498208832e03",
-      "bytes": 469091,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-guides-b3621c8f75d82cd2.kpay"
+      "signature": "df6f15b2a9e5b59f58ade0ca6113292e2bfa7a2de29be6cd92baef7549dfa2e8",
+      "sha256": "bbd979fea2054aff8290671d0d591222b76545ff4c8b2a2fcd213d1205672e4a",
+      "bytes": 469698,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-guides-df6f15b2a9e5b59f.kpay"
     },
     {
       "canister": "0e439ba8-af55-596d-a36d-52c049190796",
       "name": "home",
-      "signature": "a88fab61d302ab4f559109b36d51d0e92643202b8c3214b0336febba8cdc8066",
-      "sha256": "64ed0bfdc47b4c6ceae8cabf4547d08266456a2d717e74e2176454f11ffa0a1e",
-      "bytes": 292751,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-home-a88fab61d302ab4f.kpay"
+      "signature": "c868563e9035f838f688e63ac78d6509c58fa28b61a467a2456abc5c34a9cb19",
+      "sha256": "d3e24cd31d0595d6c2adb1ba4b7b9c5f1644ef76259e7d5c248b1698797bff88",
+      "bytes": 285589,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-home-c868563e9035f838.kpay"
     },
     {
       "canister": "b4c2e458-19bd-5d6a-be12-52af8116518d",
       "name": "ingest",
-      "signature": "3ce5d7c114bb2825300443e4a32c2a12ec4e409a172d624e5b055a6d922cdf69",
-      "sha256": "8b655b7238d1168f1b7d7deaa3b119bb235f8f4a4782dfef04e82532ba9ae87b",
-      "bytes": 218714,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-ingest-3ce5d7c114bb2825.kpay"
+      "signature": "38c0aae99304c2bc9825cc892071d3bf3a345964d64fd5010aad8e52816dd640",
+      "sha256": "2b04c2940c8961834f95edabb283ff90ed92f38a88d21e026bd230261f1cd4a2",
+      "bytes": 210947,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-ingest-38c0aae99304c2bc.kpay"
     },
     {
       "canister": "8ac49af0-eb6d-5505-aa5f-c3b61f9499c9",
       "name": "kalisi",
-      "signature": "31f11560f25a3ec9807073eba3cc4265b6e0ffb347cdbdd7b370882176247894",
-      "sha256": "0713a630829b8fdee4ce3aeb6b44b1b9ebed0c08b7e62012c6f0daa234ead7be",
-      "bytes": 835609,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-kalisi-31f11560f25a3ec9.kpay"
+      "signature": "ef59cdb745bd9b54cbd21f0e2e01f86cc57212ddf4d864f2e27a58b99d3781c7",
+      "sha256": "4931db5c8e4fcd7bb65449c2e2f52db831c19728426dd9da9effb96ba96b865f",
+      "bytes": 830676,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-kalisi-ef59cdb745bd9b54.kpay"
     },
     {
       "canister": "e0d83ace-5674-5daf-b6f9-67f7652d334c",
       "name": "lens",
-      "signature": "d347e715b7d9e46dc63069463839ba3b989639a9ecef5cd2875e99a7536d505a",
-      "sha256": "ca0a47db6d47957ac9636a2a3309f4ac235fd52fce53ac9af256e1ab1112992f",
-      "bytes": 762460,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7043/canister-lens-d347e715b7d9e46d.kpay"
+      "signature": "9e0fececbc62be0597916b748396262f2ccce59b10f2f852b101e424ad74ddb9",
+      "sha256": "d4a4495962ee727c4ee6b001c7c223f1beb3acca4a9f5635eb7c06dedf31203b",
+      "bytes": 754879,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-lens-9e0fececbc62be05.kpay"
     },
     {
       "canister": "f04ca6dd-9791-5eb9-b056-b8931d07292f",
       "name": "mail",
-      "signature": "83fbbd590e745ab46c5ec8c80bd2784142bc0ab962696531e447a904ec573fd2",
-      "sha256": "52311d25cb77971a0c25107181d554252f29e14d1a3d00ddd6c4330f795a96ea",
-      "bytes": 647528,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-mail-83fbbd590e745ab4.kpay"
+      "signature": "30d9245b6b9df17ba07785472b21d1d7d210fa77cf6431f2c21951b992df7e38",
+      "sha256": "18de35988b4ca2b6b33e9cf1c35af936cb032fbbcbd9284e911b1235a9a6b4d6",
+      "bytes": 642926,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-mail-30d9245b6b9df17b.kpay"
     },
     {
       "canister": "2bce2e48-812a-5791-8eef-9c49e296b572",
       "name": "message-system",
-      "signature": "c339c8357c13df46a0ceaa6e193f7eab2939e01b07c65a87a385a5cd5274767e",
-      "sha256": "9947b8e91d3ded03ce7d6e1f4e229cc6bbb18f8ffbf54130005cb163cdbb0acd",
-      "bytes": 173690,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-message-system-c339c8357c13df46.kpay"
+      "signature": "36586918f0f01eaf8a36db5f7addc9b533d6ca969afc840f4fec14171fdf3a70",
+      "sha256": "06ec3e50193b4da296a25beed49fd5894ff454d68bf20b4741db7606504a3c7d",
+      "bytes": 166516,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-message-system-36586918f0f01eaf.kpay"
     },
     {
       "canister": "9c4e9e53-1deb-5199-a3c1-d63c58433f0d",
       "name": "mobile",
-      "signature": "b4ce16d91c41d44e80f42b1682ef0282fe106a4f52370abbbbdab1c78b4603dc",
-      "sha256": "9a0176de10ae96ccb0f16e035be0c8ae35bd214fd05e804c6bdb454a2b2ee5be",
-      "bytes": 125881,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-mobile-b4ce16d91c41d44e.kpay"
+      "signature": "1a1ec5e84682906bad960e9d7c7e29e1707fb3d161ad2214175847405ab1af29",
+      "sha256": "c96566837f1e97afc6eaf436cdf44100786384942486999a75e231986ef4a1dd",
+      "bytes": 118291,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-mobile-1a1ec5e84682906b.kpay"
     },
     {
       "canister": "7d807732-b015-5b91-aa6d-7d5f4b3a07db",
       "name": "nostr",
-      "signature": "b478d0ce3ca9244276d4c8cd02b7a78e7a12b2e6df185b21110535fec92c9504",
-      "sha256": "ffa6893ec04634b8cb0124e5981132c4eb4c12d5cd079ac56989d61ececdc4ea",
-      "bytes": 153543,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-nostr-b478d0ce3ca92442.kpay"
+      "signature": "5b4b08435912ee4d771e7f5b1de4c992107ff73ec6aa5dde426d0ea557d6bfeb",
+      "sha256": "cee5f802fed0a355103437a6da15f50858cde7c74306e04e6dec8b7d2e35cd4c",
+      "bytes": 145988,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-nostr-5b4b08435912ee4d.kpay"
     },
     {
       "canister": "695493c4-49e2-5a31-b458-03d581515b47",
       "name": "ontology",
-      "signature": "cd414d275f2735aec9b4de3869d269250e0254c47960891040176f79dd82bd48",
-      "sha256": "da4255be1a0d54306d60263ba977af5f751612266e66b0b2f79b6132d433a079",
-      "bytes": 132021,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-ontology-cd414d275f2735ae.kpay"
+      "signature": "942728159f2d1bb800e99c18a6895c554004cf158449708eca17d58f6de39fc0",
+      "sha256": "91e9d41538f94b513a375f771596fd3b07d31be1e7afe2877c3b0b8b6264d384",
+      "bytes": 124861,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-ontology-942728159f2d1bb8.kpay"
     },
     {
       "canister": "2cf1a0ef-5fb8-5e7b-8050-36940751787c",
       "name": "people",
-      "signature": "79f2cecb3652802b8b873be6d01f15ec3b379cff382a619dc68983c1e9cf0c59",
-      "sha256": "89445d4c5270a6dd12f55edaa5b0bf5d3dc8688a320070bf09fccb921b759075",
-      "bytes": 279158,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-people-79f2cecb3652802b.kpay"
+      "signature": "e93b48ecfab1e494a7f4c967855411a2b17d85aa2ab7cc0766eb039882c514d8",
+      "sha256": "52717614f230233e7e1362736df5ce31427f7bb0d256f3eb7f99ebea096d4ee9",
+      "bytes": 275740,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-people-e93b48ecfab1e494.kpay"
     },
     {
       "canister": "b47ff454-cee1-5a17-8c79-217ea424e8f9",
       "name": "platform",
-      "signature": "271d740c81b5e916b32a1152a9988efd0d69819ab65ed1c123579cf7534d6951",
-      "sha256": "fb586c4f18455e0c18be0563e4673282531909d080d40fa3efec5b0d7d440512",
-      "bytes": 386904,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-platform-271d740c81b5e916.kpay"
+      "signature": "96788daf627bd27a3a9f00db3d4ea570ba764129fa56731452602e7a97832961",
+      "sha256": "e7c4b8027a1136f9dea6fddb3547413baa3d6afcee9c2ef9ee15076dacc4acbd",
+      "bytes": 379693,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-platform-96788daf627bd27a.kpay"
     },
     {
       "canister": "6c006b8e-c377-5708-8791-e3ef0f83b437",
@@ -302,34 +302,34 @@
     {
       "canister": "9157b368-dd27-4b58-a68f-2c0da7fb0bee",
       "name": "rdf",
-      "signature": "9d40feb9b82ee36fe481981cafe751ce00afefd47fd3033ecfc79e905cfc8310",
-      "sha256": "72277a0693f4ab106d75230db580e43d07db66808eb750709ea197e0e1fc0c32",
-      "bytes": 252652,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-rdf-9d40feb9b82ee36f.kpay"
+      "signature": "268450ec5b08835eb396c0e7bb0a99b89fb656f03c009ab4cd129baaca7811b6",
+      "sha256": "d140fa7afa20c33d1c4219ec2185563283c2b8ca864db069440b8deaefdda19b",
+      "bytes": 248882,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-rdf-268450ec5b08835e.kpay"
     },
     {
       "canister": "ec23a908-b18d-5746-a453-c6f3402235bd",
       "name": "rules",
-      "signature": "bc8db90647caec9c83baa636721d947d96e36e157cb8e0261e3b14196d6b2059",
-      "sha256": "3df917f5967e161b981e1b106b18d190311df18697c8a26ebb4f0b8aa6e61b97",
-      "bytes": 171661,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-rules-bc8db90647caec9c.kpay"
+      "signature": "f3f0d9a64147b9b1eebe4521e42db06b1366904f9f3a47dfd1873755cfd2b41b",
+      "sha256": "0811735005908be7e4cf4fe81e9e18f4c05b4b1a749791987bfd25da091a9585",
+      "bytes": 164008,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-rules-f3f0d9a64147b9b1.kpay"
     },
     {
       "canister": "966b8944-8c33-50b8-a11c-6e18b556dd9c",
       "name": "sales",
-      "signature": "e7746fb575bd7f131e83e3c376175d077468d92437f9d863dd4a1b4243b32629",
-      "sha256": "df65296af52aecf8c0ec1fcc04869279e0aebaaffde4bf043b4474fb497c5315",
-      "bytes": 298125,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-sales-e7746fb575bd7f13.kpay"
+      "signature": "72a3336bdf48dc401e87bd76e7cdf20e1cd72b0789ea850db297a1733c41337e",
+      "sha256": "685e3fc88edd299d5cc7f7acaa870d997efb1846174d35b9f35337727668ce4f",
+      "bytes": 290458,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-sales-72a3336bdf48dc40.kpay"
     },
     {
       "canister": "7c0c30cb-b0f0-58f3-8e10-2437a5903914",
       "name": "search",
-      "signature": "e4bd777723b1a56ed215b5c6ab49ff1ee85a22c52f557451409454c5d2f91f43",
-      "sha256": "d7f03fe0af80615637f7efcdb5a6d5a0e41f646d8b7df1435ac9fd2147305700",
-      "bytes": 117156,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-search-e4bd777723b1a56e.kpay"
+      "signature": "0f9cd6f4fe4d958f110c88de9911a8746a97587544fdd415156be7889b7a9970",
+      "sha256": "c80d8479ee446664d839aaca75c38f521b2f37d66fd69d12008ff53a3f1c927b",
+      "bytes": 109997,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-search-0f9cd6f4fe4d958f.kpay"
     },
     {
       "canister": "4edaf534-02f7-4f3c-b444-a7a0abb48450",
@@ -342,58 +342,58 @@
     {
       "canister": "596c82aa-1830-5bef-9488-ee02bb009f80",
       "name": "setup",
-      "signature": "6f873a7f30626ef37a1c0cdccbbaf33ad86d855e00818adb2bfb1c97bc2dd21b",
-      "sha256": "f31dac3b3848fdebe6d4c389f0e657c6b6e717b833848755cd41e7b10d3afea4",
-      "bytes": 185900,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-setup-6f873a7f30626ef3.kpay"
+      "signature": "1fd887b63ec35982e40a67769e4b0c0c895806d87b5abccdafd6938153e3d79e",
+      "sha256": "d93ec2d15e07048d9537ff91d82c82966f879145abd223456a781637265a81df",
+      "bytes": 178714,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-setup-1fd887b63ec35982.kpay"
     },
     {
       "canister": "5d246abd-7e57-40e5-9a85-1600c207ab85",
       "name": "site",
-      "signature": "019ae5c9fcd30e5f4e1dbc9ea092787c03a1ac94aabb38e9fe687c36daebe36c",
-      "sha256": "59f9eb56097f2f25988a4898986f3d5320692d4663cdafef6f4330461b32ab86",
-      "bytes": 174179,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7043/canister-site-019ae5c9fcd30e5f.kpay"
+      "signature": "b3fd75726757238d7b7654bdc18adae03d95c6fc0dc1261ce7cc50bc7b7d856c",
+      "sha256": "eed74ed78aac139586f9cfb65bf1a8fa89d90f1064e917f3fa72f47a85e8b751",
+      "bytes": 169466,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-site-b3fd75726757238d.kpay"
     },
     {
       "canister": "66037c51-9b43-5dc2-a513-e64061268f54",
       "name": "social",
-      "signature": "214d04c8c329af6e4299ce2857b78571baa2280eeb377431a4fb4b1462710166",
-      "sha256": "bec64a042aef5c20ca198a97825cc26f348cd535ad6303491ff449f9f54e43c7",
-      "bytes": 260324,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-social-214d04c8c329af6e.kpay"
+      "signature": "5374660e23cdd3f43ef6bb9ccef8df99b4d99b4a68c9e264a8b90aecb96ca65f",
+      "sha256": "344be9f6ecf577026244c9a6e624aa549c9b17fce83fcd2c551a736c0a361966",
+      "bytes": 252915,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-social-5374660e23cdd3f4.kpay"
     },
     {
       "canister": "11fca69a-3462-4d40-9b5b-4487dab64234",
       "name": "ssh",
-      "signature": "e57e3e1a6ed97a3bb7c737b8c2ad0f477023952a6db998116c1620b3c2636b3c",
-      "sha256": "af05d1f9e749ca03b09b2019c1d2025f972eebc8019201b2790ee9bfcb73efc1",
-      "bytes": 236421,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-ssh-e57e3e1a6ed97a3b.kpay"
+      "signature": "90d444aea2acff32b0ccfb6c1d10e79ccec7945134dd7019fe8323dc3ff570d7",
+      "sha256": "6b31101274bd27bd4f85ebcdd5508af052fda29f07e12dc62d3613740106fea8",
+      "bytes": 228784,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-ssh-90d444aea2acff32.kpay"
     },
     {
       "canister": "0a8f48ef-eb4b-548b-b98f-1f5c8f73db1c",
       "name": "studio",
-      "signature": "7ce33a6747a7645fc309e6d033246d2fc9ba97f49bc43f46c4908956eb0e5670",
-      "sha256": "b9e8a9fca9925897155efe9d2a599277d343f31ea04380a158a970f2a0273409",
-      "bytes": 427403,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-studio-7ce33a6747a7645f.kpay"
+      "signature": "bd0b0e0847c1bf82dfd9cc2c9a606c7eb24f56b51c4bcc0a33e4f8ed361b4a85",
+      "sha256": "c9835333fb6446fa26ff1f724bfbfcb1da4268696478e2c4ad0d634f25a94234",
+      "bytes": 419574,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-studio-bd0b0e0847c1bf82.kpay"
     },
     {
       "canister": "bf2c04ff-9ea5-594d-af09-9d9320afd2b3",
       "name": "tags",
-      "signature": "72abc89f72401a28171b2a1b427ce6213ea3622974a534813647f86c0b6e6f51",
-      "sha256": "6050548d6abce8485a7b5dd5f2941c9655b37577dc143e2eb48d78a2e2d41c12",
-      "bytes": 181732,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-tags-72abc89f72401a28.kpay"
+      "signature": "0c77377925aeb78c820f5ad9bb3b5802cc346708a98a0a138c43d4995f3e13af",
+      "sha256": "82662dd57c4e9aa16960350c3acf5e640640f50226b44f9073b0dc23f48ca7cc",
+      "bytes": 174168,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-tags-0c77377925aeb78c.kpay"
     },
     {
       "canister": "7bf9713b-c629-5379-a5dc-a8b0b61100fb",
       "name": "trading",
-      "signature": "52e7e21c56bc90fec63ba78ec2917ac7f6815fcc50ad36fc94d749b19c310ed5",
-      "sha256": "2c1df2be027b7a47eda7c1d193c843d35707a28f8d0797af64a21c5699bd7645",
-      "bytes": 292395,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-trading-52e7e21c56bc90fe.kpay"
+      "signature": "e2945234de74d65e612fea2bea8c4ac96d00cd63dff09e6ee4659c56a71b4a5c",
+      "sha256": "3d13ca1122b7fe8b5f71f4c1c19046524a496bea779783e3f097bf69f4cfa3ca",
+      "bytes": 284692,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-trading-e2945234de74d65e.kpay"
     },
     {
       "canister": "843a8258-2df0-464c-9417-59c1bb3e4202",
@@ -406,26 +406,26 @@
     {
       "canister": "348a1a50-ecb7-515b-928e-c56ff0767cff",
       "name": "work",
-      "signature": "956ab3e79288a8f058256bfb5ca00147e2637de0180ec8265d96f15dca4625ee",
-      "sha256": "59445888273540f7129b17f4ad942bee13d15b3a1ba0a6fbd6aa44677dc0c418",
-      "bytes": 222779,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-work-956ab3e79288a8f0.kpay"
+      "signature": "fe5eac9fc1288afc061d152fbfc54e0fb27df8fba38583da39ec4d656eb0bbc0",
+      "sha256": "6421974226acbb95fac4c89d3981cb4e76e6bfe1d4bad3a3f37daf9624e0b857",
+      "bytes": 215133,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-work-fe5eac9fc1288afc.kpay"
     },
     {
       "canister": "e41e6d92-ec7c-57ce-a6d4-9d062ccf1514",
       "name": "workflow",
-      "signature": "a841dc17cdae17cb77be3614ca0b98a0af02f06c65c691a2fadf0bfc1146e895",
-      "sha256": "5bff3dbd61ee264a264efdaa34ea23137f4377b5ceacae33939b052381e5f12e",
-      "bytes": 487258,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-workflow-a841dc17cdae17cb.kpay"
+      "signature": "bdd59fda9a5a650dadf76e19d7baf4fdd4e4e868fc77df5c5e96b00c8477e572",
+      "sha256": "9cf77bc4943f7651864810e7395d445a534b33eda2ef899573742a39150035e3",
+      "bytes": 479199,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-workflow-bdd59fda9a5a650d.kpay"
     },
     {
       "canister": "3f07b96d-7084-579c-ab22-6b229262516c",
       "name": "zoom",
-      "signature": "26d8753f3b3e3f489d96a024ccba767a55bf99d41106b8b7b8fc8a3852f78520",
-      "sha256": "eeaacedba9479eff162e5c40e97b83acb7ff1500309a6b0381e23d7007300b19",
-      "bytes": 205139,
-      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7041/canister-zoom-26d8753f3b3e3f48.kpay"
+      "signature": "be43c0036042f1f99859dfb180d4690990e8049b960b2d4854d48f3d5a2e0d81",
+      "sha256": "d918c2923b3fb422a375ab0c36daf747644322ecc022dd932c953fb37bd6f35d",
+      "bytes": 197484,
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7046/canister-zoom-be43c0036042f1f9.kpay"
     }
   ]
 }
