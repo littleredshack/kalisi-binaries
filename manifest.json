@@ -1,0 +1,45 @@
+{
+  "build": 7199,
+  "shackCommit": "cd58c4fde6018345c7691dc6d440c74c6e16644d",
+  "engineCommit": "cd58c4fde6018345c7691dc6d440c74c6e16644d",
+  "cutAt": "2026-12-28T17:53:51.000000000Z",
+  "publishedAt": "1798481025326000000",
+  "artefacts": [
+    {
+      "platform": "darwin-arm64",
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7199/kalisi-mac-7199.dmg",
+      "bytes": 25775336,
+      "sha256": "8b36168b4342bb96d495c31ca0ccdbf7d0bb7085924f469b1f71dc8e2341e3e4",
+      "signature": "8e08452e3d8979896508037dc3f5ad703715a5240da584d150e1b7a23054ef4550ef6d042a63f7a0456eb654247a50339e77ff7f8766d88e94983c4a79cb2306",
+      "identitySignature": "4986f8cc398e0e9f0655100a8dd6d5f2513a736b91d90643e4c4b5388e9e6e03fd4ecb1f1357d6dec0939daf8bcf46223e51611e2e0e1836f85550cc66dcf103",
+      "signingKey": "26040279307c50ffcec9a70b3dd5d36f727af25b9573cfdf94d7e2d870426f62"
+    },
+    {
+      "platform": "darwin-x64",
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7199/kalisi-mac-7199.dmg",
+      "bytes": 25775336,
+      "sha256": "8b36168b4342bb96d495c31ca0ccdbf7d0bb7085924f469b1f71dc8e2341e3e4",
+      "signature": "5c73bb83624a92e5611f459c01a2e719bacf95d56355736bed5cff632fc3f5736ec73d50a2ca3d503e251a6d86af0ac89bf6bbcd969d8e69500e724ff5b78704",
+      "identitySignature": "a2b7004c01735628365b64e709bb0706c25a4b2db4ce29f7a6209851bd235003f26d83ed0b524cedbb0d0250e00b145c0b96e22f5b5588630f1e93fe43f20e06",
+      "signingKey": "26040279307c50ffcec9a70b3dd5d36f727af25b9573cfdf94d7e2d870426f62"
+    },
+    {
+      "platform": "linux-x64",
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7199/kalisi-linux-7199.tar.gz",
+      "bytes": 16207636,
+      "sha256": "ae73941ae5aad7b6770cabf6a3369674105e2cd215637d48166a6d4a0269c643",
+      "signature": "2d5c533ca5f4c661effc06cb8346207d51c72c084de6f1035e4d973b5e94bce5c82b7652ab05cdd85269a02e136c06afd1d912596c3725716bd09b7a2c16a100",
+      "identitySignature": "46404c64ded45cb756ba9d77787d080bf1bd24520b6734c8f428d3507c57cca58762155f511a9e3b2cc18cbacef71257117f526fa8c0cd8f59cf4398475d9c0a",
+      "signingKey": "26040279307c50ffcec9a70b3dd5d36f727af25b9573cfdf94d7e2d870426f62"
+    },
+    {
+      "platform": "windows-x64",
+      "url": "https://github.com/littleredshack/kalisi-binaries/releases/download/v7199/kalisi-windows-7199.zip",
+      "bytes": 16027792,
+      "sha256": "afa27e082f296573dbed78088dedb50ca655741ab8ba81730b2f3fb1cd1afa12",
+      "signature": "ee4406aab61b7c77fb4bd8058e4bb9c894b3db79399f404e54eb1704e344479842785f549a097c092343e750b6d0fb87ea4fc8133ebc35424e92863166405a08",
+      "identitySignature": "cbdad63afef92bcf30f65ad09f62b6a80418ec72c06b799e2f0c23ea58b7fb5eb8f55f3387a693306593e7ec41b33315a2766b9dc625ec0f931743fa8a635401",
+      "signingKey": "26040279307c50ffcec9a70b3dd5d36f727af25b9573cfdf94d7e2d870426f62"
+    }
+  ]
+}
